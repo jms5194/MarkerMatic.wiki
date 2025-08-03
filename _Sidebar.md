@@ -1,5 +1,5 @@
-**Application**
-* [Preferences](preferences)
+**Application**<br>
+[Preferences](preferences)
 
-**Consoles**
-* [Studer Vista](studer-vista)
+**Consoles**<br>
+[Studer Vista](studer-vista)
