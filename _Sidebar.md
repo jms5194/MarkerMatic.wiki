@@ -1,4 +1,4 @@
-### Application
+**Application**
 * [Preferences](preferences)
 
 **Consoles**
